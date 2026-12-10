@@ -21,7 +21,6 @@
           pkgs.azure-cli.extensions.amg
           pkgs.azure-cli.extensions.monitor-control-service
         ])
-        pkgs.terraform-refplace
       ];
     };
 }
