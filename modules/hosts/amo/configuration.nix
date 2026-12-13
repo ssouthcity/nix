@@ -2,8 +2,8 @@
 {
   flake.nixosConfigurations.amo = inputs.nixpkgs.lib.nixosSystem {
     system = "x86_64-linux";
-    modules = with self.nixosModules; [
-      inputs.nixos-hardware.nixosModules.lenovo-legion-15ach6h
+    modules = with self.modules.nixos; [
+      inputs.nixos-hardware.modules.nixos.lenovo-legion-15ach6h
 
       amoConfiguration
       amoHardware
@@ -17,7 +17,7 @@
     ];
   };
 
-  flake.nixosModules.amoConfiguration =
+  flake.modules.nixos.amoConfiguration =
     { pkgs, ... }:
     {
       # Bootloader

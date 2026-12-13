@@ -1,5 +1,5 @@
 {
-  flake.nixosModules.base = {
+  flake.modules.nixos.base = {
     system.autoUpgrade = {
       enable = true;
       flake = "github:ssouthcity/nix";

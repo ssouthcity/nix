@@ -5,7 +5,7 @@
     nixvim.inputs.nixpkgs.follows = "nixpkgs";
   };
 
-  flake.homeModules.nixvim = {
+  flake.modules.homeManager.nixvim = {
     imports = [
       inputs.nixvim.homeModules.default
     ];

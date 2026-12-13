@@ -1,5 +1,5 @@
 {
-  flake.nixosModules.ai = { pkgs, ... }: {
+  flake.modules.nixos.ai = { pkgs, ... }: {
     allowedUnfreePackages = [
       "cccl"
       "cuda_crt"

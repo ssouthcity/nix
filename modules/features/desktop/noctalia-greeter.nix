@@ -5,7 +5,7 @@
     noctalia-greeter.inputs.nixpkgs.follows = "nixpkgs";
   };
 
-  flake.nixosModules.desktop = {
+  flake.modules.nixos.desktop = {
     imports = [
       inputs.noctalia-greeter.nixosModules.default
     ];

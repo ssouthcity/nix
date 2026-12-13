@@ -8,7 +8,7 @@
     };
   };
 
-  flake.homeModules.browser = {
+  flake.modules.homeManager.browser = {
     imports = [
       inputs.zen-browser.homeModules.default
     ];

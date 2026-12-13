@@ -1,5 +1,5 @@
 {
-  flake.homeModules.nixvim = {
+  flake.modules.homeManager.nixvim = {
     programs.nixvim.keymaps = [
       {
         action = "<cmd>Oil<cr>";

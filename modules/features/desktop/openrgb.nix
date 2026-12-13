@@ -1,5 +1,5 @@
 {
-  flake.nixosModules.desktop = {
+  flake.modules.nixos.desktop = {
     services.hardware.openrgb = {
       enable = true;
       startupProfile = "default.orp";

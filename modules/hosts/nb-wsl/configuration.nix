@@ -2,7 +2,7 @@
 {
   flake.nixosConfigurations.nb-wsl = inputs.nixpkgs.lib.nixosSystem {
     system = "x86_64-linux";
-    modules = with self.nixosModules; [
+    modules = with self.modules.nixos; [
       nbConfiguration
 
       base
@@ -10,7 +10,7 @@
     ];
   };
 
-  flake.nixosModules.nbConfiguration =
+  flake.modules.nixos.nbConfiguration =
     { pkgs, ... }:
     {
       imports = [

@@ -1,5 +1,5 @@
 {
-  flake.nixosModules.gaming = {
+  flake.modules.nixos.gaming = {
     allowedUnfreePackages = [
       "steam"
       "steam-original"

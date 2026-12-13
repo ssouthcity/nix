@@ -2,7 +2,7 @@
 {
   flake.nixosConfigurations.neptr = inputs.nixpkgs.lib.nixosSystem {
     system = "x86_64-linux";
-    modules = with self.nixosModules; [
+    modules = with self.modules.nixos; [
       neptrConfiguration
       neptrHardware
       neptrDisks
@@ -18,7 +18,7 @@
     ];
   };
 
-  flake.nixosModules.neptrConfiguration =
+  flake.modules.nixos.neptrConfiguration =
     { pkgs, ... }:
     {
       # Bootloader

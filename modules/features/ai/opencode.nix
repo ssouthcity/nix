@@ -1,5 +1,5 @@
 {
-  flake.homeModules.ai = {
+  flake.modules.homeManager.ai = {
     programs.opencode = {
       enable = true;
       settings = {

@@ -42,7 +42,7 @@ in
     stylix.inputs.nixpkgs.follows = "nixpkgs";
   };
 
-  flake.nixosModules.stylix =
+  flake.modules.nixos.stylix =
     { pkgs, ... }:
     {
       imports = [ inputs.stylix.nixosModules.stylix ];
@@ -58,7 +58,7 @@ in
       };
     };
 
-  flake.homeModules.stylix =
+  flake.modules.homeManager.stylix =
     { pkgs, ... }:
     {
       imports = [ inputs.stylix.homeModules.stylix ];

@@ -1,5 +1,5 @@
 {
-  flake.homeModules.nixvim = {
+  flake.modules.homeManager.nixvim = {
     programs.nixvim.plugins.treesitter = {
       enable = true;
 

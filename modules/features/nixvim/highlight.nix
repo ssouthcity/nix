@@ -5,7 +5,7 @@ let
   };
 in
 {
-  flake.homeModules.nixvim = {
+  flake.modules.homeManager.nixvim = {
     programs.nixvim.highlight = {
       Normal = transparent;
       NonText = transparent;

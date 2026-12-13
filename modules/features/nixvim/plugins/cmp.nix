@@ -1,5 +1,5 @@
 {
-  flake.homeModules.nixvim = {
+  flake.modules.homeManager.nixvim = {
     programs.nixvim.plugins.luasnip = {
       enable = true;
     };

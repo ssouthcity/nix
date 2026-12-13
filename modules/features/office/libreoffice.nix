@@ -1,5 +1,5 @@
 {
-  flake.homeModules.office = { pkgs, ... }: {
+  flake.modules.homeManager.office = { pkgs, ... }: {
     home.packages = [
       pkgs.libreoffice
     ];

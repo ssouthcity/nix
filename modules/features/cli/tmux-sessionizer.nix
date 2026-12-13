@@ -1,5 +1,5 @@
 {
-  flake.homeModules.cli =
+  flake.modules.homeManager.cli =
     { pkgs, ... }:
     let
       toml = pkgs.formats.toml { };

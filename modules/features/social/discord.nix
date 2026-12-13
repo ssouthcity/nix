@@ -1,5 +1,5 @@
 {
-  flake.homeModules.social =
+  flake.modules.homeManager.social =
     { pkgs, ... }:
     {
       allowedUnfreePackages = [

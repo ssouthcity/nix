@@ -1,5 +1,5 @@
 {
-  flake.nixosModules.base = {
+  flake.modules.nixos.base = {
     time.timeZone = "Europe/Oslo";
 
     # This setting is required for Windows Dual Boot.

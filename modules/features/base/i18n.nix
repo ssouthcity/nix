@@ -1,5 +1,5 @@
 {
-  flake.nixosModules.base = {
+  flake.modules.nixos.base = {
     # Locale used for OS and applications
     i18n.defaultLocale = "en_US.UTF-8";
 

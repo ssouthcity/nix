@@ -1,5 +1,5 @@
 {
-  flake.homeModules.work =
+  flake.modules.homeManager.work =
     { pkgs, ... }:
     let
       pinnedTerraformOverlay = final: _prev: {

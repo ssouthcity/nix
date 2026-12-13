@@ -1,5 +1,5 @@
 {
-  flake.homeModules.cli = {
+  flake.modules.homeManager.cli = {
     programs.git = {
       enable = true;
       lfs.enable = true;

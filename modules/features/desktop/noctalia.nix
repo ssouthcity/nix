@@ -12,7 +12,7 @@
     ];
   };
 
-  flake.homeModules.desktop = {
+  flake.modules.homeManager.desktop = {
     imports = [
       inputs.noctalia.homeModules.default
     ];

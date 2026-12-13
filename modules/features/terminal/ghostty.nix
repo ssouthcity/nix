@@ -1,5 +1,5 @@
 {
-  flake.homeModules.terminal = {
+  flake.modules.homeManager.terminal = {
     programs.ghostty = {
       enable = true;
       settings = {

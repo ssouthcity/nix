@@ -1,5 +1,5 @@
 {
-  flake.homeModules.gaming =
+  flake.modules.homeManager.gaming =
     { pkgs, ... }:
     {
       home.packages = [ pkgs.gale ];

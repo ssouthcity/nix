@@ -2,7 +2,7 @@
 {
   flake.homeConfigurations."southcity" = inputs.home-manager.lib.homeManagerConfiguration {
     pkgs = inputs.nixpkgs.legacyPackages.x86_64-linux;
-    modules = with self.homeModules; [
+    modules = with self.modules.homeManager; [
       personalConfiguration
 
       ai
@@ -24,7 +24,7 @@
 
   flake.homeConfigurations."southcity@nb-wsl" = inputs.home-manager.lib.homeManagerConfiguration {
     pkgs = inputs.nixpkgs.legacyPackages.x86_64-linux;
-    modules = with self.homeModules; [
+    modules = with self.modules.homeManager; [
       workConfiguration
 
       ai
@@ -36,14 +36,14 @@
     ];
   };
 
-  flake.homeModules.personalConfiguration = {
+  flake.modules.homeManager.personalConfiguration = {
     home.username = "southcity";
     home.homeDirectory = "/home/southcity";
 
     home.stateVersion = "23.11";
   };
 
-  flake.homeModules.workConfiguration = {
+  flake.modules.homeManager.workConfiguration = {
     home.username = "southcity";
     home.homeDirectory = "/home/southcity";
 

@@ -1,5 +1,5 @@
 {
-  flake.homeModules.cli =
+  flake.modules.homeManager.cli =
     {
       config,
       pkgs,

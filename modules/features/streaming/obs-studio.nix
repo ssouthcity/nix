@@ -1,5 +1,5 @@
 {
-  flake.homeModules.streaming =
+  flake.modules.homeManager.streaming =
     { pkgs, ... }:
     {
       programs.obs-studio = {

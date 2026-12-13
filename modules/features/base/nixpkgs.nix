@@ -18,6 +18,6 @@ let
     };
 in
 {
-  flake.nixosModules.base = genericModule;
-  flake.homeModules.base = genericModule;
+  flake.modules.nixos.base = genericModule;
+  flake.modules.homeManager.base = genericModule;
 }

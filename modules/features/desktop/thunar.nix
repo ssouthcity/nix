@@ -1,5 +1,5 @@
 {
-  flake.nixosModules.desktop = {
+  flake.modules.nixos.desktop = {
     programs.thunar = {
       enable = true;
     };

@@ -1,6 +1,6 @@
 { inputs, ... }:
 {
-  flake.nixosModules.base = {
+  flake.modules.nixos.base = {
     # Garbage collect NixOS generations
     nix.gc = {
       automatic = true;

@@ -1,5 +1,5 @@
 {
-  flake.homeModules.homelab =
+  flake.modules.homeManager.homelab =
     { pkgs, ... }:
     {
       home.packages = [ 

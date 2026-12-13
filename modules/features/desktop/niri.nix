@@ -1,5 +1,5 @@
 {
-  flake.nixosModules.desktop =
+  flake.modules.nixos.desktop =
     { pkgs, ... }:
     {
       environment.systemPackages = [
@@ -11,7 +11,7 @@
       };
     };
 
-  flake.homeModules.desktop =
+  flake.modules.homeManager.desktop =
     { config, ... }:
     {
       xdg.configFile."niri/config.kdl".text = ''
