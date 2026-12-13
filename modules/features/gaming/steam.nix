@@ -1,12 +1,12 @@
 {
-  flake.modules.nixos.gaming = {
-    allowedUnfreePackages = [
-      "steam"
-      "steam-original"
-      "steam-unwrapped"
-      "steam-run"
-    ];
+  unfreePackages = [
+    "steam"
+    "steam-original"
+    "steam-unwrapped"
+    "steam-run"
+  ];
 
+  flake.modules.nixos.gaming = {
     programs.steam = {
       enable = true;
       remotePlay.openFirewall = true;

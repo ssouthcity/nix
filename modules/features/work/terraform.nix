@@ -1,4 +1,6 @@
 {
+  unfreePackages = [ "terraform" ];
+
   flake.modules.homeManager.work =
     { pkgs, ... }:
     let
@@ -11,8 +13,6 @@
       };
     in
     {
-      allowedUnfreePackages = [ "terraform" ];
-
       nixpkgs.overlays = [ pinnedTerraformOverlay ];
 
       home.packages = [

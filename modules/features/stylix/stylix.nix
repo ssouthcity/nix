@@ -61,16 +61,5 @@ in
   flake.modules.homeManager.stylix =
     { pkgs, ... }:
     {
-      imports = [ inputs.stylix.homeModules.stylix ];
-
-      stylix = {
-        enable = true;
-        image = wallpaper;
-        base16Scheme = base16SchemeFile pkgs;
-        polarity = "dark";
-        cursor = cursor pkgs;
-        icons = icons pkgs;
-        fonts = fonts pkgs;
-      };
     };
 }

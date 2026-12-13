@@ -1,15 +1,15 @@
 {
-  flake.modules.nixos.ai = { pkgs, ... }: {
-    allowedUnfreePackages = [
-      "cccl"
-      "cuda_crt"
-      "cuda_cudart"
-      "cuda_nvcc"
-      "cuda_nvrtc"
-      "libcublas"
-      "libnvvm"
-    ];
+  unfreePackages = [
+    "cccl"
+    "cuda_crt"
+    "cuda_cudart"
+    "cuda_nvcc"
+    "cuda_nvrtc"
+    "libcublas"
+    "libnvvm"
+  ];
 
+  flake.modules.nixos.ai = { pkgs, ... }: {
     services.ollama = {
       enable = true;
       package = pkgs.ollama-cuda;

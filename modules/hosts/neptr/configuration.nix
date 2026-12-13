@@ -3,6 +3,8 @@
   flake.nixosConfigurations.neptr = inputs.nixpkgs.lib.nixosSystem {
     system = "x86_64-linux";
     modules = with self.modules.nixos; [
+      home-manager
+
       neptrConfiguration
       neptrHardware
       neptrDisks
@@ -15,6 +17,9 @@
       gaming
       nvidia
       stylix
+
+      # users
+      southcity
     ];
   };
 
@@ -105,7 +110,6 @@
       # $ nix search wget
       environment.systemPackages = [
         pkgs.vim
-        pkgs.home-manager
       ];
 
       # Enable support for Logitech peripherals

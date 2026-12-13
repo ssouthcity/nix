@@ -1,13 +1,13 @@
 {
+  unfreePackages = [
+    "nvidia-x11"
+    "nvidia-settings"
+    "nvidia-persistenced"
+  ];
+
   flake.modules.nixos.nvidia =
     { config, pkgs, ... }:
     {
-      allowedUnfreePackages = [
-        "nvidia-x11"
-        "nvidia-settings"
-        "nvidia-persistenced"
-      ];
-
       hardware.graphics = {
         enable = true;
         extraPackages = [ pkgs.nvidia-vaapi-driver ];

@@ -1,12 +1,12 @@
 {
+  unfreePackages = [
+    "discord"
+    "discord-unwrapped"
+  ];
+
   flake.modules.homeManager.social =
     { pkgs, ... }:
     {
-      allowedUnfreePackages = [
-        "discord"
-        "discord-unwrapped"
-      ];
-
       home.packages = [
         pkgs.discord
       ];
