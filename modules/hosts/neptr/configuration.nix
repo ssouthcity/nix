@@ -96,16 +96,6 @@
 
       security.polkit.enable = true;
 
-      # Define a user account. Don't forget to set a password with ‘passwd’.
-      users.users.southcity = {
-        isNormalUser = true;
-        description = "Stian Sørby";
-        extraGroups = [
-          "networkmanager"
-          "wheel"
-        ];
-      };
-
       # List packages installed in system profile. To search, run:
       # $ nix search wget
       environment.systemPackages = [

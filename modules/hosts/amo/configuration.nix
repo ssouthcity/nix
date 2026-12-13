@@ -5,6 +5,8 @@
     modules = with self.modules.nixos; [
       inputs.nixos-hardware.modules.nixos.lenovo-legion-15ach6h
 
+      home-manager
+
       amoConfiguration
       amoHardware
       amoDisks
@@ -14,6 +16,9 @@
       desktop
       gaming
       nvidia
+
+      # users
+      southcity
     ];
   };
 
@@ -67,17 +72,6 @@
         # use the example session manager (no others are packaged yet so this is enabled by default,
         # no need to redefine it in your config for now)
         #media-session.enable = true;
-      };
-
-      # Define a user account. Don't forget to set a password with ‘passwd’.
-      users.users.southcity = {
-        isNormalUser = true;
-        description = "Stian Sørby";
-        initialPassword = "ChangeMe!";
-        extraGroups = [
-          "networkmanager"
-          "wheel"
-        ];
       };
 
       # Install firefox.
