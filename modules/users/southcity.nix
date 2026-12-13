@@ -10,6 +10,7 @@
       homeManager.southcity = {
         imports = with self.modules.homeManager; [
           ai
+          base
           browser
           cli
           desktop
@@ -21,6 +22,7 @@
           streaming
           stylix
           terminal
+          work
         ];
 
         home.stateVersion = "23.11";

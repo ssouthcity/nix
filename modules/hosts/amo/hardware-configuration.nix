@@ -1,5 +1,5 @@
 {
-  flake.modules.nixos.amoHardware =
+  flake.modules.nixos.amo =
     {
       config,
       lib,

@@ -1,5 +1,5 @@
 {
-  flake.modules.nixos.neptrHardware =
+  flake.modules.nixos.neptr =
     {
       config,
       lib,

@@ -1,6 +1,6 @@
 { inputs, ... }:
 {
-  flake.modules.nixos.amoDisks = {
+  flake.modules.nixos.amo = {
     imports = [ inputs.disko.nixosModules.disko ];
 
     disko.devices = {
