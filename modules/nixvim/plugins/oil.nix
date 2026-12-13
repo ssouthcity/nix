@@ -1,6 +1,6 @@
 {
-  flake.modules.homeManager.nixvim = {
-    programs.nixvim.keymaps = [
+  flake.modules.nixvim.base = {
+    keymaps = [
       {
         action = "<cmd>Oil<cr>";
         key = "-";
@@ -12,7 +12,7 @@
       }
     ];
 
-    programs.nixvim.plugins.oil = {
+    plugins.oil = {
       enable = true;
 
       settings = {

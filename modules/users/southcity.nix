@@ -16,7 +16,6 @@
           gamedev
           gaming
           homelab
-          nixvim
           office
           social
           streaming

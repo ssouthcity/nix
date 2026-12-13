@@ -1,8 +1,8 @@
 {
-  flake.modules.homeManager.nixvim = {
-    programs.ripgrep.enable = true;
+  flake.modules.nixvim.base = {
+    dependencies.ripgrep.enable = true;
 
-    programs.nixvim.plugins.telescope = {
+    plugins.telescope = {
       enable = true;
 
       extensions = {

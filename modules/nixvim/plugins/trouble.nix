@@ -1,6 +1,6 @@
 {
-  flake.modules.homeManager.nixvim = {
-    programs.nixvim.keymaps = [
+  flake.modules.nixvim.base = {
+    keymaps = [
       {
         action = "<cmd>Trouble diagnostics toggle<cr>";
         key = "<leader>xx";
@@ -21,7 +21,7 @@
       }
     ];
 
-    programs.nixvim.plugins.trouble = {
+    plugins.trouble = {
       enable = true;
     };
   };

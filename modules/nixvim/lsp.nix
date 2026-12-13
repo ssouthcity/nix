@@ -1,8 +1,8 @@
 {
-  flake.modules.homeManager.nixvim = {
-    programs.nixvim.plugins.lsp.enable = true;
+  flake.modules.nixvim.base = {
+    plugins.lsp.enable = true;
 
-    programs.nixvim.lsp = {
+    lsp = {
       servers = {
         gopls.enable = true;
         helm_ls.enable = true;

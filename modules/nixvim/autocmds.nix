@@ -1,6 +1,6 @@
 {
-  flake.modules.homeManager.nixvim = {
-    programs.nixvim.autoCmd = [
+  flake.modules.nixvim.base = {
+    autoCmd = [
       {
         event = "TextYankPost";
         callback = {

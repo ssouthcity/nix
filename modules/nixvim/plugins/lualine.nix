@@ -1,6 +1,6 @@
 {
-  flake.modules.homeManager.nixvim = {
-    programs.nixvim.plugins.lualine = {
+  flake.modules.nixvim.base = {
+    plugins.lualine = {
       enable = true;
 
       settings = {

@@ -12,6 +12,7 @@
       ai
       base
       browser
+      cli
       containers
       desktop
       gaming

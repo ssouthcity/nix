@@ -1,14 +1,14 @@
 {
-  flake.modules.homeManager.nixvim = {
-    programs.nixvim.plugins.luasnip = {
+  flake.modules.nixvim.base = {
+    plugins.luasnip = {
       enable = true;
     };
 
-    programs.nixvim.plugins.friendly-snippets = {
+    plugins.friendly-snippets = {
       enable = true;
     };
 
-    programs.nixvim.plugins.cmp = {
+    plugins.cmp = {
       enable = true;
 
       settings = {
