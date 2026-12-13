@@ -10,7 +10,6 @@
       homeManager.southcity = {
         imports = with self.modules.homeManager; [
           ai
-          base
           browser
           cli
           desktop

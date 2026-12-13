@@ -7,6 +7,7 @@
       base
       containers
       nix-ld
+      work
 
       # users
       southcity
