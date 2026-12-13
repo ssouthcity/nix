@@ -2,7 +2,7 @@
   flake.modules.homeManager.homelab =
     { pkgs, ... }:
     {
-      home.packages = [ 
+      home.packages = [
         pkgs.age
         pkgs.cosign
         pkgs.fluxcd

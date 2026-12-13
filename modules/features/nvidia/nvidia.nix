@@ -28,10 +28,10 @@
         "nvidia_drm.fbdev=1"
       ];
 
-      boot.initrd.kernelModules = [ 
-        "nvidia" 
-        "nvidia_modeset" 
-        "nvidia_drm" 
+      boot.initrd.kernelModules = [
+        "nvidia"
+        "nvidia_modeset"
+        "nvidia_drm"
       ];
     };
 }

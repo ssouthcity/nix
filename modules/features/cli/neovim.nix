@@ -9,7 +9,7 @@ let
     imports = [ config.flake.modules.nixvim.base ];
     nixpkgs.source = inputs.nixpkgs;
   };
-in 
+in
 {
   flake-file.inputs = {
     nixvim.url = "github:nix-community/nixvim";

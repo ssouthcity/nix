@@ -59,7 +59,7 @@ in
     };
 
   flake.modules.homeManager.stylix =
-    { pkgs, ... }:
+    { ... }:
     {
     };
 }

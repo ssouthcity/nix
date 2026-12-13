@@ -2,15 +2,15 @@
   inputs,
   ...
 }:
-let 
+let
   home-manager-config = {
     home-manager = {
-        verbose = true;
-        useUserPackages = true;
-        useGlobalPkgs = true;
-        backupFileExtension = "backup";
-        backupCommand = "rm";
-        overwriteBackup = true;
+      verbose = true;
+      useUserPackages = true;
+      useGlobalPkgs = true;
+      backupFileExtension = "backup";
+      backupCommand = "rm";
+      overwriteBackup = true;
     };
   };
 in

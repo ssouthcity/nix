@@ -1,4 +1,4 @@
-{ self, ... }: 
+{ self, ... }:
 {
   config.flake.factory.user = username: isAdmin: {
     nixos."${username}" = { lib, pkgs, ... }: {

@@ -1,8 +1,8 @@
-{ 
+{
   config,
   lib,
   self,
-  ... 
+  ...
 }:
 let
   unfree = config.unfreePackages;
@@ -16,8 +16,7 @@ in
 
   config = {
     flake.modules.nixos.base = { lib, ... }: {
-      nixpkgs.config.allowUnfreePredicate =
-        pkg: builtins.elem (lib.getName pkg) unfree;
+      nixpkgs.config.allowUnfreePredicate = pkg: builtins.elem (lib.getName pkg) unfree;
 
       nixpkgs.overlays = [ self.overlays.default ];
     };
