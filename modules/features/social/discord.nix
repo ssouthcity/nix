@@ -1,20 +1,28 @@
 {
   unfreePackages = [
-    "discord"
-    "discord-unwrapped"
+    "discord-canary"
+    "discord-canary-unwrapped"
   ];
 
   flake.modules.homeManager.social =
     { pkgs, ... }:
+    let
+      discordPkg = pkgs.discord-canary;
+    in
     {
-      home.packages = [
-        pkgs.discord
-      ];
+      programs.discord = {
+        enable = true;
+        package = discordPkg;
+        configName = builtins.replaceStrings [ "-" ] [ "" ] discordPkg.pname;
+        settings = {
+          SKIP_HOST_UPDATE = true;
+        };
+      };
 
       xdg.autostart = {
         enable = true;
         entries = [
-          "${pkgs.discord}/share/applications/discord.desktop"
+          "${discordPkg}/share/applications/${discordPkg.pname}.desktop"
         ];
       };
     };

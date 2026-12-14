@@ -1,6 +1,6 @@
 let
   pinnedTerraformOverlay = final: prev: {
-    terraform = prev.terraform.overrideAttrs(_: {
+    terraform = prev.terraform.overrideAttrs (_: {
       version = "1.12.0";
       src = final.fetchFromGitHub {
         owner = "hashicorp";
