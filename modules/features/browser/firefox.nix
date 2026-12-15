@@ -13,4 +13,10 @@
 
     stylix.targets.firefox.profileNames = [ "default" ];
   };
+
+  flake.modules.homeManager.impermanence = {
+    home.persistence."/persist".directories = [
+      ".config/firefox"
+    ];
+  };
 }

@@ -106,4 +106,10 @@
 
     stylix.targets.zen-browser.profileNames = [ "default" ];
   };
+
+  flake.modules.homeManager.impermanence = {
+    home.persistence."/persist".directories = [
+      ".config/zen"
+    ];
+  };
 }

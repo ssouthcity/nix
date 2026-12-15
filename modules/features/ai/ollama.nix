@@ -21,4 +21,13 @@
       ];
     };
   };
+
+  flake.modules.nixos.impermanence = {
+    environment.persistence."/persist".directories = [
+      {
+        directory = "/var/lib/private/ollama";
+        mode = "0700";
+      }
+    ];
+  };
 }

@@ -10,4 +10,10 @@
 
     home.sessionVariables.TERM = "ghostty";
   };
+
+  flake.modules.homeManager.impermanence = {
+    home.persistence."/persist".directories = [
+      ".local/state/ghostty"
+    ];
+  };
 }

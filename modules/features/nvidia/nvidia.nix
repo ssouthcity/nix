@@ -34,4 +34,11 @@
         "nvidia_drm"
       ];
     };
+
+  flake.modules.homeManager.impermanence = {
+    home.persistence."/persist".directories = [
+      ".nv"
+      ".cache/nvidia"
+    ];
+  };
 }

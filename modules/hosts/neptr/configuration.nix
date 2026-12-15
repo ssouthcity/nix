@@ -12,6 +12,7 @@
       desktop
       gaming
       home-manager
+      impermanence
       logitech
       nix-ld
       nvidia

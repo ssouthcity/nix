@@ -14,4 +14,10 @@
       enable = true;
     };
   };
+
+  flake.modules.nixos.impermanence = {
+    environment.persistence."/persist".directories = [
+      "/var/lib/noctalia-greeter"
+    ];
+  };
 }

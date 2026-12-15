@@ -47,4 +47,17 @@
       "@wheel"
     ];
   };
+
+  flake.modules.nixos.impermanence = {
+    environment.persistence."/persist".directories = [
+      "/root/.cache/nix"
+    ];
+  };
+
+  flake.modules.homeManager.impermanence = {
+    home.persistence."/persist".directories = [
+      ".cache/nix"
+      ".local/share/nix"
+    ];
+  };
 }
