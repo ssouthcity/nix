@@ -14,4 +14,10 @@
       "/var/lib/docker"
     ];
   };
+
+  flake.modules.homeManager.impermanence = {
+    home.persistence."/persist".directories = [
+      ".local/share/docker"
+    ];
+  };
 }

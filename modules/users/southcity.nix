@@ -17,11 +17,11 @@
           gaming
           homelab
           office
+          security
           social
           streaming
           stylix
           terminal
-          work
         ];
 
         home.stateVersion = "23.11";
